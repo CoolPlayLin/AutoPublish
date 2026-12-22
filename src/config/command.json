@@ -6503,5 +6503,15 @@
     "executedCommand": "D:\\a\\AutoPublish\\AutoPublish\\src\\komac.exe update KuaiFan.DooTask --urls https://github.com/kuaifan/dootask/releases/download/v1.13.0/DooTask-v1.13.0-win-arm64.exe https://github.com/kuaifan/dootask/releases/download/v1.13.0/DooTask-v1.13.0-win-x64.exe https://github.com/kuaifan/dootask/releases/download/v1.13.0/DooTask-v1.13.0-win.exe --version 1.13.0 --created-with AutoPublish --created-with-url https://github.com/CoolPlayLin/AutoPublish --submit --token ***",
     "returnedCode": 1,
     "time": "2026-12-21 04:38:54"
+  },
+  {
+    "executedCommand": "D:\\a\\AutoPublish\\AutoPublish\\src\\komac.exe update DenoLand.Deno --urls https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-pc-windows-msvc.from-2.9.9.bsdiff https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-pc-windows-msvc.zip https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-pc-windows-msvc.from-2.9.9.bsdiff https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-pc-windows-msvc.zip --version 2.9.10 --created-with AutoPublish --created-with-url https://github.com/CoolPlayLin/AutoPublish --submit --token ***",
+    "returnedCode": 1,
+    "time": "2026-12-22 18:55:13"
+  },
+  {
+    "executedCommand": "D:\\a\\AutoPublish\\AutoPublish\\src\\komac.exe update Genymobile.scrcpy --urls https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-win32-v5.2.zip https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-win64-v5.2.zip https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-winarm64-v5.2.zip --version 5.2 --created-with AutoPublish --created-with-url https://github.com/CoolPlayLin/AutoPublish --submit --token ***",
+    "returnedCode": 1,
+    "time": "2026-12-22 18:55:15"
   }
 ]
