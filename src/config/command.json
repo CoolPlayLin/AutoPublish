@@ -6518,5 +6518,20 @@
     "executedCommand": "D:\\a\\AutoPublish\\AutoPublish\\src\\komac.exe update DOSBoxStaging.DOSBoxStaging --urls https://github.com/dosbox-staging/dosbox-staging/releases/download/v0.83.1/dosbox-staging-windows-x64-v0.83.1-setup.exe https://github.com/dosbox-staging/dosbox-staging/releases/download/v0.83.1/dosbox-staging-windows-x64-v0.83.1.zip --version 0.83.1 --created-with AutoPublish --created-with-url https://github.com/CoolPlayLin/AutoPublish --submit --token ***",
     "returnedCode": 0,
     "time": "2026-12-24 13:28:55"
+  },
+  {
+    "executedCommand": "D:\\a\\AutoPublish\\AutoPublish\\src\\komac.exe update Gleam.Gleam --urls https://github.com/gleam-lang/gleam/releases/download/v1.20.0/gleam-v1.20.0-aarch64-pc-windows-msvc.zip https://github.com/gleam-lang/gleam/releases/download/v1.20.0/gleam-v1.20.0-x86_64-pc-windows-msvc.zip --version 1.20.0 --created-with AutoPublish --created-with-url https://github.com/CoolPlayLin/AutoPublish --submit --token ***",
+    "returnedCode": 1,
+    "time": "2026-12-30 15:53:21"
+  },
+  {
+    "executedCommand": "D:\\a\\AutoPublish\\AutoPublish\\src\\komac.exe update SABnzbdTeam.SABnzbd --urls https://github.com/sabnzbd/sabnzbd/releases/download/5.2.1/SABnzbd-5.2.1-win-setup.exe --version 5.2.1 --created-with AutoPublish --created-with-url https://github.com/CoolPlayLin/AutoPublish --submit --token ***",
+    "returnedCode": 1,
+    "time": "2026-12-30 15:53:28"
+  },
+  {
+    "executedCommand": "D:\\a\\AutoPublish\\AutoPublish\\src\\komac.exe update 7zip.7zip --urls https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.exe https://github.com/ip7z/7zip/releases/download/26.07/7z2607-arm64.exe https://github.com/ip7z/7zip/releases/download/26.07/7z2607.exe --version 26.07 --created-with AutoPublish --created-with-url https://github.com/CoolPlayLin/AutoPublish --submit --token ***",
+    "returnedCode": 1,
+    "time": "2026-12-30 15:53:31"
   }
 ]
