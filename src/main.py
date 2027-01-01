@@ -60,7 +60,7 @@ def prepare_komac(path: str, DEVELOP_MODE: bool = False) -> pathlib.Path:
     if not DEVELOP_MODE or os.environ.get("PULL_REQUEST_CI"):
         with open(Komac, "wb+") as f:
             file = requests.get(
-                "https://github.com/russellbanks/Komac/releases/download/nightly/komac-nightly-x86_64-pc-windows-msvc.exe",
+                "https://github.com/russellbanks/Komac/releases/download/v2.12.1/komac-2.12.1-x86_64-pc-windows-msvc.exe",
                 verify=False,
             )
             f.write(file.content)
